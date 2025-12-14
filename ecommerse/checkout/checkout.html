@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+<h2>Order Summary</h2>
+<div id="orderSummary"></div>
+
+<h2>Checkout Details</h2>
+
+<form id="checkoutForm">
+
+  <input type="text" id="name" placeholder="Full Name">
+  <small class="error" id="nameError"></small>
+
+  <input type="email" id="email" placeholder="Email">
+  <small class="error" id="emailError"></small>
+
+  <input type="text" id="phone" placeholder="Phone Number">
+  <small class="error" id="phoneError"></small>
+
+  <textarea id="address" placeholder="Delivery Address"></textarea>
+  <small class="error" id="addressError"></small>
+
+  <button type="submit">Place Order</button>
+</form>
+
+<script src="checkout.js"></script>
+</body>
+</html>
+

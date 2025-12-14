@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: url(/images/footwearwallpaper.jfif);
+}
+
+nav {
+  height: 70px;
+  background: rgb(75, 39, 15);
+  color: white;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.products {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: rgb(233, 223, 223, 0.15);
+    backdrop-filter: blur(7px);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product-img {
+  height: 220px;
+  background: #ddd;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.controls {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
